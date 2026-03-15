@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | Graviton Sports</title>
+    <meta name="description"
+        content="Explore the full collection of Graviton Sports athletic gear, including American Football uniforms, Ice Hockey jerseys, Baseball apparel, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="collection-page">
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="./images/GRAVITON SPORTS for website.png" alt="Graviton Sports Logo">
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li>
+                        <a href="collection.html" class="active">COLLECTION <i class="fas fa-chevron-down nav-icon-small"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="collection.html?category=football">American Football</a></li>
+                            <li><a href="collection.html?category=hockey">Ice Hockey</a></li>
+                            <li><a href="collection.html?category=baseball">Baseball</a></li>
+                            <li><a href="collection.html?category=basketball">Basketball</a></li>
+                            <li><a href="collection.html" class="nav-dropdown-view-all">View Full Inventory</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="manufacturing.html">MANUFACTURING</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                </ul>
+                <label for="nav-toggle" class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <div class="header-actions">
+                    <a href="#" aria-label="Search"><i class="fas fa-search text-white"></i></a>
+                    <a href="contact.php" class="btn btn-primary">CONTACT</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Collection Hero -->
+    <section class="collection-hero">
+        <div class="container">
+            <div class="collection-header-flex">
+                <div class="header-left">
+                    <span class="hero-tag">ALL GEAR / ALL CATEGORIES</span>
+                    <h1 class="italic-title">INVENTORY</h1>
+                </div>
+                <div class="header-right">
+                    <div class="inventory-count">
+                        <span class="count-num">29</span>
+                        <span class="count-label">TOTAL ITEMS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Collection Layout -->
+    <section class="inventory-section">
+        <div class="container">
+            <div class="inventory-grid">
+
+                <!-- Filter Radios (Hidden) -->
+                <input type="radio" name="gear-filter" id="filter-all" class="filter-radio" checked>
+                <input type="radio" name="gear-filter" id="filter-football" class="filter-radio">
+                <input type="radio" name="gear-filter" id="filter-hockey" class="filter-radio">
+                <input type="radio" name="gear-filter" id="filter-baseball" class="filter-radio">
+                <input type="radio" name="gear-filter" id="filter-basketball" class="filter-radio">
+
+                <!-- Sidebar -->
+                <aside class="inventory-sidebar">
+                    <div class="sectors-card">
+                        <div class="sectors-header">
+                            <span class="sectors-title">SECTORS</span>
+                            <label for="filter-all" class="btn-reset">RESET</label>
+                        </div>
+
+                        <label for="filter-all" class="sector-item" id="item-all">
+                            <span>ALL GEAR <br> COLLECTION</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </label>
+
+                        <label for="filter-football" class="sector-item" id="item-football">
+                            <span>AMERICAN <br> FOOTBALL <br> UNIFORM</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </label>
+
+                        <label for="filter-hockey" class="sector-item" id="item-hockey">
+                            <span>ICE HOCKEY <br> JERSEYS</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </label>
+
+                        <label for="filter-baseball" class="sector-item" id="item-baseball">
+                            <span>BASEBALL <br> JERSEYS</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </label>
+
+                        <label for="filter-basketball" class="sector-item" id="item-basketball">
+                            <span>BASKETBALL <br> JERSEYS</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </label>
+                    </div>
+
+                    <div class="sidebar-cta-card">
+                        <h4>CUSTOM ORDERS</h4>
+                        <p>Get your team gears manufactured with precision.</p>
+                        <a href="manufacturing.html" class="btn-link">GET QUOTE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </aside>
+
+                <!-- Product Grid -->
+                <div class="product-listing">
+                    <div class="listing-filters">
+                        <div class="active-filters">
+                            <span>Showing all products</span>
+                        </div>
+                        <div class="sort-by">
+                            <label for="sort-products">SORT BY:</label>
+                            <select id="sort-products" title="Sort products">
+                                <option>LATEST ARRIVALS</option>
+                                <option>PRICE: LOW TO HIGH</option>
+                                <option>PRICE: HIGH TO LOW</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="inventory-product-grid">
+                        <!-- AMERICAN FOOTBALL PRODUCTS -->
+                        <a href="product-detail.html" class="inventory-card" data-category="football" data-price="120">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1589131008106-9937a0ad301a?w=600&h=800&fit=crop"
+                                    alt="Football Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>USA AMERICAN FOOTBALL SET BL...</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $120.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="football" data-price="130">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1628974826161-f94703e22ed4?w=600&h=800&fit=crop"
+                                    alt="Football Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>PRO TEAM FOOTBALL JERSEY</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $130.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="football" data-price="110">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=600&h=800&fit=crop"
+                                    alt="Football Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>VARSITY FOOTBALL UNIFORM</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $110.00</span></div>
+                            </div>
+                        </a>
+                        <!-- Add more football items to simulate 10 -->
+                        <a href="product-detail.html" class="inventory-card" data-category="football" data-price="125">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1542332606-b3d27038676b?w=600&h=800&fit=crop"
+                                    alt="Football Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>ELITE SERIES FOOTBALL KIT</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $125.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="football" data-price="115">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1589131008106-9937a0ad301a?w=600&h=800&fit=crop"
+                                    alt="Football Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>CUSTOM LEAGUE UNIFORM</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $115.00</span></div>
+                            </div>
+                        </a>
+
+                        <!-- ICE HOCKEY PRODUCTS -->
+                        <a href="product-detail.html" class="inventory-card" data-category="hockey" data-price="145">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=600&h=800&fit=crop"
+                                    alt="Hockey Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>NEW HOCKEY SET IN BLACK/BLUE...</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $145.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="hockey" data-price="150">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1515703407324-5f753afd8be8?w=600&h=800&fit=crop"
+                                    alt="Hockey Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>ICE RINK PRO JERSEY</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $150.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="hockey" data-price="140">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1580748141549-71748dbe0bdc?w=600&h=800&fit=crop"
+                                    alt="Hockey Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>WINTER LEAGUE HOCKEY SET</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $140.00</span></div>
+                            </div>
+                        </a>
+                        <!-- Add more hockey items -->
+                        <a href="product-detail.html" class="inventory-card" data-category="hockey" data-price="160">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=600&h=800&fit=crop"
+                                    alt="Hockey Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>GOALIE PERFORMANCE GEAR</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $160.00</span></div>
+                            </div>
+                        </a>
+
+                        <!-- BASEBALL PRODUCTS -->
+                        <a href="product-detail.html" class="inventory-card" data-category="baseball" data-price="110">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1566577739112-510d4bf9390?w=600&h=800&fit=crop"
+                                    alt="Baseball Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>USA BASEBALL REPLICA JERSEY...</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $110.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="baseball" data-price="100">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1543796076-809ba1d898ba?w=600&h=800&fit=crop"
+                                    alt="Baseball Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>MAJOR LEAGUE STYLE SHIRT</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $100.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="baseball" data-price="115">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1558021212-51b6ecfa0db9?w=600&h=800&fit=crop"
+                                    alt="Baseball Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>PITCHER PERFORMANCE TOP</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $115.00</span></div>
+                            </div>
+                        </a>
+
+                        <!-- BASKETBALL PRODUCTS -->
+                        <a href="product-detail.html" class="inventory-card" data-category="basketball" data-price="95">
+                            <div class="product-badge">NEW ARRIVAL</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1515248137935-4c5496f8d3b3?w=600&h=800&fit=crop"
+                                    alt="Basketball Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>BASKETBALL PRO KIT - ELITE</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $95.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="basketball" data-price="85">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1543796076-809ba1d898ba?w=600&h=800&fit=crop"
+                                    alt="Basketball Jersey"></div>
+                            <div class="inventory-info">
+                                <h3>GRAVITON HOOPS JERSEY</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $85.00</span></div>
+                            </div>
+                        </a>
+                        <a href="product-detail.html" class="inventory-card" data-category="basketball" data-price="65">
+                            <div class="product-badge">MEMBER PRICE</div>
+                            <div class="inventory-img"><img
+                                    src="https://images.unsplash.com/photo-1515248137935-4c5496f8d3b3?w=600&h=800&fit=crop"
+                                    alt="Basketball Shorts"></div>
+                            <div class="inventory-info">
+                                <h3>ELITE BASKETBALL SHORTS</h3>
+                                <div class="price-row"><span class="price">MEMBER PRICE - $65.00</span></div>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <div class="footer-col">
+                    <div class="logo footer-logo-container">
+                        <img src="./images/GRAVITON SPORTS for website.png" alt="Graviton Sports Logo"
+                            class="footer-logo-sm">
+                    </div>
+                    <p>Advanced athletic gear for the modern competitor.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Follow us on YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>OB COLLECTIONS</h4>
+                    <ul>
+                        <li><a href="#">Shop All</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="manufacturing.html">Manufacturing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>REPORT HUB</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Legal Info</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2026 Graviton Sports. All rights reserved.</p>
+                </div>
+                <div class="footer-meta-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-payments-bar">
+                <p>WE ACCEPT ELITE GATEWAYS</p>
+                <div class="payment-grid">
+                    <span><i class="fab fa-cc-visa"></i> VISA</span>
+                    <span><i class="fab fa-cc-mastercard"></i> MASTERCARD</span>
+                    <span><i class="fab fa-cc-amex"></i> AMEX</span>
+                    <span><i class="fab fa-cc-paypal"></i> PAYPAL</span>
+                    <span><i class="fab fa-apple-pay"></i> APPLE PAY</span>
+                    <span><i class="fab fa-stripe"></i> STRIPE</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
